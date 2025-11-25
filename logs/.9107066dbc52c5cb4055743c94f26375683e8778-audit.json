@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/yazan/Documents/ProVisionGroup/Pro Vision Air/Page/logs/.9107066dbc52c5cb4055743c94f26375683e8778-audit.json",
+    "files": [
+        {
+            "date": 1764005903763,
+            "name": "/Users/yazan/Documents/ProVisionGroup/Pro Vision Air/Page/logs/mcp-puppeteer-2025-11-24.log",
+            "hash": "f0f603e2b5f0f61228bd3d2e0d13a53eb0d4b6f1eae8476e5879452e9aa104e1"
+        }
+    ],
+    "hashType": "sha256"
+}

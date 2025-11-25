@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "The Importance of Indoor Air Quality in the Middle East",
+        "slug": "importance-of-iaq-middle-east",
+        "date": "November 20, 2024",
+        "excerpt": "Why advanced filtration is crucial for health and productivity in our unique climate.",
+        "content": "<p>Living in the Middle East presents unique challenges when it comes to air quality. Frequent sandstorms, high humidity, and extreme heat mean that we spend a significant amount of time indoors. This makes Indoor Air Quality (IAQ) a critical factor for our health and well-being.</p><h3>The Dust Factor</h3><p>Fine particulate matter from sand and dust can easily penetrate standard building envelopes. Without proper filtration, these particles circulate through HVAC systems, leading to respiratory issues and allergies.</p><h3>Our Solution</h3><p>At Pro Vision Air, we specialize in high-efficiency filtration systems designed specifically for these harsh conditions. Our HEPA and activated carbon filters ensure that the air you breathe is free from harmful pollutants.</p>",
+        "image": "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?q=80&w=2564&auto=format&fit=crop"
+    },
+    {
+        "id": 2,
+        "title": "5 Signs Your Building Needs Better Air Filtration",
+        "slug": "5-signs-building-needs-filtration",
+        "date": "November 15, 2024",
+        "excerpt": "Is your HVAC system doing enough? Check for these warning signs.",
+        "content": "<p>Many building managers assume their standard HVAC filters are sufficient. However, signs of poor air quality are often overlooked until they become major problems.</p><ul><li><strong>Visible Dust Accumulation:</strong> If you see dust settling on surfaces shortly after cleaning, your filtration is inadequate.</li><li><strong>Stale Odors:</strong> Persistent smells often indicate mold or bacterial growth within the ducts.</li><li><strong>High Energy Bills:</strong> Clogged filters force systems to work harder, increasing energy consumption.</li></ul><p>Upgrading your filtration system not only improves health but can also reduce operational costs in the long run.</p>",
+        "image": "https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2670&auto=format&fit=crop"
+    },
+    {
+        "id": 3,
+        "title": "Understanding HEPA Standards",
+        "slug": "understanding-hepa-standards",
+        "date": "November 10, 2024",
+        "excerpt": "What does 'True HEPA' really mean? We break down the technical standards.",
+        "content": "<p>High Efficiency Particulate Air (HEPA) is a standard of efficiency set by the U.S. Department of Energy. To qualify as HEPA, an air filter must remove (from the air that passes through) 99.97% of particles that have a size of 0.3 micrometers.</p><p>This standard is critical for environments like hospitals and clean rooms, but it is becoming increasingly popular in commercial and residential spaces as awareness of air quality grows.</p>",
+        "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2670&auto=format&fit=crop"
+    }
+]
